@@ -33,4 +33,4 @@ Once you are to a new window with the project structure on the left, you have su
 
 Type `cd YOUR_PROJECT_ROOT_DIRECTORY` and hit enter. For me it would be `cd /Users/riley/bell-magizine`. If you have installed npm successfuly, type `npm install` and hit enter. A new folder should be created called `node_modules`. 
 
-Now you are ready to code! See the (Git Workflow)[Git-Workflow] Wiki to learn what to do next.
+Now you are ready to code! See the (Git Workflow)[https://github.com/rileyjsumner/Bell-Magazine/wiki/Git-Workflow] Wiki to learn what to do next.
