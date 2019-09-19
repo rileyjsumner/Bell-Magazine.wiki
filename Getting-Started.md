@@ -19,7 +19,7 @@ There will be a variety of technologies used but that shouldn't scare you off. T
 
 - [Git](https://git-scm.com/docs/gittutorial) - This will be used to share code with other developers on the project. Think of it as the "Google Drive" of coding
 - [Command Line/Terminal](https://www.codecademy.com/learn/learn-the-command-line) - Knowing some basic cmd or terminal commands should help you with this project
-- HTML/CSS - this is the basic web language 
+- HTML/CSS - this is the basic web language. [Tutorial](https://www.codecademy.com/learn/paths/web-development)
 - [VueJS](https://vuejs.org/v2/guide) - this is the javascript framework being used... It's okay if you don't understand this
 - [SCSS/SASS](https://sass-lang.com/) - a css pre-processor. For the most part the same as CSS, with a few minor syntax changes.
 
